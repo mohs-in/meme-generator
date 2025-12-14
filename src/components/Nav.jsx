@@ -1,4 +1,4 @@
-import {getImageUrl} from "../src/imgs.js";
+import {getImageUrl} from "../imgs.js";
 
 
 export default function Header() {

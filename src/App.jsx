@@ -1,5 +1,5 @@
-import Nav from '../components/Nav.jsx'
-import Hero from '../components/Hero.jsx'
+import Nav from './components/Nav.jsx'
+import Hero from './components/Hero.jsx'
 import './App.css'
 function App() {
 
